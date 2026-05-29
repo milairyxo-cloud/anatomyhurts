@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomy Hurts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	
+
+    <!-- HEADER -->
+<header>
+        <nav class="navbar">
+<a href="index.html">			<img src="media/logoenpng.png" width="110" height="100" alt=""/></a>																													 
+
+            <ul class="menu">
+              <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="productos.html">Productos</a></li>
+				<li><a href="prints.html">Prints</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+</header>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(#2d5c8a, #a9c3d8);
+            color: #000;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        header h1 {
+            font-size: 18px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #1f3d6d;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 40px;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .instagram {
+            font-size: 28px;
+            margin-top: 20px;
+        }
+
+        /* FORM */
+        .newsletter {
+            background: #ddd;
+            width: 60%;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .newsletter h3 {
+            letter-spacing: 2px;
+        }
+
+        .newsletter p {
+            color: #1f3d6d;
+        }
+
+        .form-group {
+            margin: 15px 0;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #999;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            border: 2px solid #444;
+            background: white;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1f3d6d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .newsletter {
+                width: 90%;
+            }
+
+            .hero h2 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h2>Contacto</h2>
+    <div class="instagram"> <a href="https://www.instagram.com/anatomy_hurts?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><img src="media/instagram.jpg" width="35" height="30" alt=""/></a> <a href="https://www.instagram.com/anatomy_hurts?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">anatomy_hurts</a></div>
+</section>
+
+<section class="newsletter">
+    <h3>RECIBIR EL BOLETÍN DE NOTICIAS</h3>
+    <p>no te pierdas las nuevas colecciones, eventos y contenido exclusivo</p>
+
+    <div class="form-group">
+        <label>Correo</label>
+        <input type="email" placeholder="Tu correo">
+    </div>
+
+    <div class="form-group">
+        <label>Ciudad</label>
+        <input type="text" placeholder="Tu ciudad">
+    </div>
+
+    <button>Enviar</button>
+</section>
+
+<footer>
+    Anatomy Hurts ™ Derechos Reservados 2026
+</footer>
+
+</body>
+</html>

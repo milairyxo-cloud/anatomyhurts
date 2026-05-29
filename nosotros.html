@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#003B7A;
+    color:white;
+}
+
+/* NAVBAR */
+header{
+    background:#f2f2f2;
+    padding:20px 50px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    width:120px;
+}
+
+.menu{
+    display:flex;
+    gap:60px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+    color:#1E5BFF;
+}
+
+.menu a.active{
+    color:black;
+}
+
+/* CONTENIDO */
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.titulo{
+    font-size:70px;
+    margin-bottom:40px;
+    text-shadow:3px 3px 4px rgba(0,0,0,0.5);
+}
+
+/* VIDEO */
+.video{
+    width:100%;
+    height:350px;
+    background:#e5e5e5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:60px;
+}
+
+.play{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:black;
+    position:relative;
+}
+
+.play::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-40%,-50%);
+    border-top:30px solid transparent;
+    border-bottom:30px solid transparent;
+    border-left:50px solid white;
+}
+
+/* SECCION INFO */
+.info{
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+
+/* TARJETA LOGO */
+.tarjeta{
+    width:240px;
+    height:600px;
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.tarjeta img{
+    width:180px;
+}
+
+/* TEXTO */
+.texto{
+    max-width:650px;
+    font-size:22px;
+    line-height:1.8;
+    text-align:center;
+    font-family:Georgia, serif;
+}
+
+/* FOOTER */
+footer{
+    background:#00284F;
+    text-align:center;
+    padding:25px;
+    margin-top:80px;
+    font-size:20px;
+    font-family:Georgia, serif;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    .menu{
+        gap:20px;
+    }
+
+    .menu a{
+        font-size:18px;
+    }
+
+    .titulo{
+        font-size:50px;
+    }
+
+    .info{
+        flex-direction:column;
+    }
+
+    .texto{
+        font-size:18px;
+    }
+
+    .tarjeta{
+        width:200px;
+        height:450px;
+    }
+}
+</style>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <nav>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomy Hurts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	
+
+    <!-- HEADER -->
+<header>
+        <nav class="navbar"> <img src="media/logoenpng.png" width="110" height="100" alt=""/><img 
+																													   width="1" height="1" alt=""/>
+
+            <ul class="menu">
+              <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="productos.html">Productos</a></li>
+				<li><a href="prints.html">Prints</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+</header>
+       
+  </nav>
+</header>
+
+<!-- CONTENIDO -->
+<section class="contenedor"><a href="https://www.youtube.com/watch?v=vDSuBK5YDfs"><img src="media/galeria1.jpg" width="1118" height="838" alt=""/></a>
+
+    <h1 class="titulo">&nbsp;SERIES 01</h1>
+
+    <!-- VIDEO -->
+	
+
+
+    <!-- INFORMACION -->
+    <h3> Entre ciencia, arte y emoción, cada pieza revela
+      el cuerpo no como objeto estético, sino como
+      territorio de memoria, fragilidad y experiencia.</h3>
+    <div class="info">
+      <p> Anatomy Hurts explora la anatomía humana
+        como un lenguaje visual y emocional.
+        Inspirada en estructuras internas del cuerpo&nbsp;</p>
+      <p>&nbsp;—huesos, tejidos y órganos—</p>
+      <p>&nbsp;la marca transforma lo invisible en superficie. </p>
+      <!-- TARJETA -->
+        <div class="tarjeta">
+           <img src="media/radiografia3.PNG" alt="Anatomy Hurts">
+        </div>
+
+        <!-- TEXTO -->
+        <div class="texto">
+
+            <p><br>
+				
+</p>
+<br>
+
+        
+
+      </div>
+
+</section>
+
+<!-- FOOTER -->
+    <footer class="footer">
+        Anatomy Hurts ™ Derechos Reservados 2026
+</footer>
+
+</body>
+</html>
